@@ -1,0 +1,31 @@
+html, body, #app {
+  margin: 0;
+  min-height: 100%;
+}
+
+:root {
+  --page: #e8eef6;
+  --ink: #1e1a22;
+  --muted: #878a99;
+  --surface: #fff;
+  --line: #e9ebec;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #e8eef6;
+  color: var(--ink);
+}
+
+[data-bs-theme="dark"] {
+  --page: #0f1114;
+  --ink: #e9ebec;
+  --muted: #adb5bd;
+  --surface: #1a1c1f;
+  --line: #2c2e30;
+}
+
+[data-bs-theme="dark"] body {
+  background: #0f1114;
+  color: var(--ink);
+}

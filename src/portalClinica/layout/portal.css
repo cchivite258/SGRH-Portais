@@ -1,0 +1,205 @@
+.portal-clinica {
+  --bg: #e8eef6;
+  --surface: #ffffff;
+  --ink: #1e1a22;
+  --muted: #878a99;
+  --accent: #4ab0c1;
+  --accent-dark: #3a96a6;
+  --accent-soft: rgba(74, 176, 193, 0.16);
+  --line: #e9ebec;
+  --warn-bg: rgba(246, 183, 73, 0.18);
+  --warn: #b5811b;
+  --danger-bg: rgba(255, 108, 108, 0.16);
+  --danger: #e25454;
+  --ok-bg: rgba(45, 203, 115, 0.16);
+  --ok: #1ea85c;
+  --info-bg: rgba(55, 98, 234, 0.12);
+  --info: #3762ea;
+  --hover: #f3f6f9;
+  --track: #eef0f7;
+  --shadow: 0 10px 28px rgba(15, 23, 42, 0.05);
+  min-height: 100dvh;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Poppins", sans-serif;
+  font-size: 0.8125rem;
+  line-height: 1.45;
+}
+.portal-clinica, .portal-clinica *, .portal-clinica *::before, .portal-clinica *::after { box-sizing: border-box; }
+.portal-clinica a { color: inherit; }
+.portal-clinica button, .portal-clinica input, .portal-clinica select, .portal-clinica textarea { font: inherit; color: inherit; }
+.portal-clinica button:focus-visible, .portal-clinica a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.portal-clinica .skip { position: absolute; left: 12px; top: -48px; z-index: 50; background: var(--ink); color: white; padding: 8px 12px; border-radius: 4px; }
+.portal-clinica .skip:focus { top: 12px; }
+.portal-clinica .frame { display: flex; min-height: 100dvh; }
+.portal-clinica .maincol { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.portal-clinica .aside { width: 250px; flex: 0 0 250px; background: radial-gradient(circle at top left, rgba(74, 176, 193, 0.18), transparent 28%), linear-gradient(180deg, #0b1422 0%, #101a2b 52%, #0b1523 100%); border-right: 1px solid rgba(105, 129, 161, 0.24); color: #dce7f4; display: flex; flex-direction: column; padding: 20px 12px; position: sticky; top: 0; height: 100dvh; }
+.portal-clinica .brand { display: flex; gap: 10px; align-items: center; padding: 4px 8px 14px; }
+.portal-clinica .brand strong, .portal-clinica .brand small { display: block; }
+.portal-clinica .brand strong { font-size: 14px; font-weight: 600; letter-spacing: -0.01em; }
+.portal-clinica .brand small, .portal-clinica .muted { color: var(--muted); }
+.portal-clinica .aside .brand small { color: #7f95b0; }
+.portal-clinica .mark { width: 28px; height: 28px; border-radius: 10px; display: grid; place-items: center; background: var(--accent); color: white; flex: none; }
+.portal-clinica .menu-search { position: relative; margin: 0 2px 10px; }
+.portal-clinica .menu-search .v-icon { position: absolute; left: 10px; top: 50%; transform: translateY(-50%); color: #7ed4e2; pointer-events: none; }
+.portal-clinica .menu-search input { width: 100%; box-sizing: border-box; min-height: 36px; padding: 0 12px 0 34px; border: 1px solid rgba(125, 154, 189, 0.22); border-radius: 12px; background: rgba(255, 255, 255, 0.06); color: #d7e5f5; font: inherit; font-size: 0.78rem; font-weight: 500; }
+.portal-clinica .menu-search input::placeholder { color: #8ba3bf; }
+.portal-clinica .menu-search input:focus { outline: none; border-color: rgba(74, 176, 193, 0.45); box-shadow: 0 0 0 3px rgba(74, 176, 193, 0.14); }
+.portal-clinica .nav { display: grid; gap: 2px; }
+.portal-clinica .nav-link { display: flex; align-items: center; gap: 8px; min-height: 36px; padding: 0 8px; border-radius: 10px; border: 1px solid transparent; text-decoration: none; font-size: 0.78rem; font-weight: 600; color: #dce7f4; transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease; }
+.portal-clinica .nav-ico { display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; flex: 0 0 26px; border-radius: 8px; background: rgba(74, 176, 193, 0.18); color: #7ed4e2; }
+.portal-clinica .nav-link[aria-current="page"] { background: linear-gradient(90deg, rgba(74, 176, 193, 0.34), rgba(74, 176, 193, 0.12)); border-color: rgba(74, 176, 193, 0.28); color: #fff; }
+.portal-clinica .nav-link[aria-current="page"] .nav-ico { background: linear-gradient(135deg, #5ec4d4 0%, #3a96a6 100%); color: #fff; }
+.portal-clinica .nav-link:hover { background: rgba(255, 255, 255, 0.04); color: #fff; transform: translateX(1px); }
+.portal-clinica .nav-empty { margin: 8px 4px; color: #8ba3bf; font-size: 0.75rem; }
+.portal-clinica .nav-count { margin-left: auto; font-style: normal; color: #7ed4e2; font-size: 11px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.portal-clinica .aside-foot { margin-top: auto; display: grid; gap: 6px; padding-top: 16px; }
+.portal-clinica .aside-foot a { color: var(--muted); text-decoration: none; font-weight: 500; padding: 6px 8px; }
+.portal-clinica .aside-foot a:hover { color: var(--accent); }
+.portal-clinica .top { position: sticky; top: 0; z-index: 12; height: 70px; display: flex; align-items: center; gap: 10px; padding: 0 22px; background: var(--surface); border-bottom: 1px solid var(--line); }
+.portal-clinica .brand-mobile { display: none; }
+.portal-clinica .menu-btn { display: inline-flex; }
+.portal-clinica .spacer { flex: 1; }
+.portal-clinica .phase { font-size: 12px; font-weight: 500; color: var(--muted); }
+.portal-clinica .icon-btn, .portal-clinica .menu-btn, .portal-clinica .user-btn { position: relative; min-width: 40px; min-height: 40px; border: 0; background: transparent; border-radius: 12px; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; gap: 8px; padding: 0 8px; color: var(--ink); }
+.portal-clinica .icon-btn:hover, .portal-clinica .menu-btn:hover, .portal-clinica .user-btn:hover { background: var(--hover); }
+.portal-clinica .avatar { width: 28px; height: 28px; border-radius: 99px; background: var(--accent-soft); color: var(--accent-dark); display: grid; place-items: center; font-size: 12px; font-weight: 600; }
+.portal-clinica .badge { position: absolute; top: 4px; right: 4px; min-width: 16px; height: 16px; border-radius: 99px; background: #ff6c6c; color: white; font-size: 10px; display: grid; place-items: center; }
+.portal-clinica .pop { position: fixed; top: 78px; right: 18px; width: min(360px, calc(100vw - 24px)); background: var(--surface); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow); z-index: 25; padding: 8px; }
+.portal-clinica .pop header { display: flex; justify-content: space-between; align-items: center; padding: 8px; }
+.portal-clinica .pop header button { display: inline-flex; align-items: center; gap: 6px; border: 0; background: transparent; color: var(--accent); cursor: pointer; font-weight: 600; }
+.portal-clinica .pop a { display: block; text-decoration: none; padding: 10px; border-radius: 4px; }
+.portal-clinica .menu-pop a { display: flex; align-items: center; gap: 8px; text-decoration: none; padding: 10px; border-radius: 4px; }
+.portal-clinica .pop a:hover, .portal-clinica .menu-pop a:hover { background: var(--accent-soft); }
+.portal-clinica .pop a strong, .portal-clinica .pop a span { display: block; }
+.portal-clinica .pop a span { color: var(--muted); font-size: 13px; }
+.portal-clinica .menu-pop { width: 240px; }
+.portal-clinica .menu-pop button { display: flex; align-items: center; gap: 8px; width: 100%; text-align: left; border: 0; background: transparent; color: inherit; font: inherit; padding: 10px; border-radius: 4px; cursor: pointer; }
+.portal-clinica .menu-pop button:hover { background: var(--accent-soft); }
+.portal-clinica .scrim { position: fixed; inset: 0; border: 0; background: rgba(30, 26, 34, 0.45); z-index: 20; }
+.portal-clinica .content { padding: 18px 22px 28px; }
+.portal-clinica .content-inner { width: 100%; }
+.portal-clinica .bottom { display: none; }
+.portal-clinica .page-head { display: flex; justify-content: space-between; gap: 12px; align-items: flex-end; margin-bottom: 14px; }
+.portal-clinica .kicker { margin: 0 0 4px; color: var(--muted); font-size: 11px; font-weight: 500; }
+.portal-clinica .page-title { margin: 0; font-size: 1.22rem; font-weight: 600; letter-spacing: -0.02em; line-height: 1.25; }
+.portal-clinica .lede { margin: 4px 0 0; color: var(--muted); max-width: 58ch; font-size: 0.8125rem; }
+.portal-clinica .section-title { margin: 16px 0 8px; font-size: 0.92rem; font-weight: 600; }
+.portal-clinica .back { display: inline-flex; margin-bottom: 6px; color: var(--muted); text-decoration: none; font-weight: 500; font-size: 0.8125rem; }
+.portal-clinica .card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); }
+.portal-clinica .card-pad { padding: 14px; }
+.portal-clinica .stack { display: grid; gap: 12px; }
+.portal-clinica .grid-2 { display: grid; grid-template-columns: 1.35fr 0.85fr; gap: 12px; }
+.portal-clinica .stats { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); overflow: hidden; }
+.portal-clinica .stats .card { border: 0; border-radius: 0; }
+.portal-clinica .stats .stat + .stat { border-left: 1px solid var(--line); }
+.portal-clinica .stat span { display: block; color: var(--muted); font-size: 11px; }
+.portal-clinica .tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.portal-clinica .stat strong, .portal-clinica .big { display: block; margin-top: 2px; font-size: 1.15rem; font-weight: 600; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+.portal-clinica .tile { display: flex; flex-direction: column; gap: 6px; min-height: 112px; padding: 16px; border-radius: 4px; border: 1px solid var(--line); background: var(--surface); text-decoration: none; }
+.portal-clinica .tile:hover { border-color: var(--accent); }
+.portal-clinica .tile em { font-style: normal; color: var(--muted); font-size: 13px; }
+.portal-clinica .plan-card { background: var(--surface); }
+.portal-clinica .btn { position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 32px; padding: 0 12px; border-radius: 8px; border: 1px solid transparent; background: var(--surface); font-size: 0.8125rem; font-weight: 500; text-decoration: none; cursor: pointer; }
+.portal-clinica .btn.btn-primary,
+.portal-clinica .btn.btn-primary:hover,
+.portal-clinica a.btn.btn-primary { background: var(--accent); color: #fff; }
+.portal-clinica .btn.btn-primary:hover { background: var(--accent-dark); }
+.portal-clinica .btn.btn-primary .v-icon { color: #fff; }
+.portal-clinica .btn-ghost { border-color: var(--line); }
+.portal-clinica .btn[disabled] { opacity: 0.55; cursor: not-allowed; }
+.portal-clinica .btn input[type="file"] { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+.portal-clinica .callout { border-radius: 12px; padding: 12px 14px; background: var(--warn-bg); border: 1px solid rgba(246, 183, 73, 0.45); }
+.portal-clinica .callout strong { display: block; font-size: 0.875rem; }
+.portal-clinica .callout p { margin: 4px 0 10px; font-size: 0.8125rem; }
+.portal-clinica .callout[data-tone="danger"] { background: var(--danger-bg); border-color: rgba(255, 108, 108, 0.4); }
+.portal-clinica .callout[data-tone="ok"] { background: var(--ok-bg); border-color: rgba(45, 203, 115, 0.4); }
+.portal-clinica .callout[data-tone="info"] { background: var(--info-bg); border-color: rgba(74, 176, 193, 0.4); }
+.portal-clinica .meter { height: 6px; background: var(--track); border-radius: 99px; overflow: hidden; }
+.portal-clinica .meter > span { display: block; height: 100%; background: var(--accent); }
+.portal-clinica .meter[data-hot="true"] > span { background: #f6b749; }
+.portal-clinica .meter-label { display: flex; justify-content: space-between; gap: 12px; font-size: 12px; margin-bottom: 6px; }
+.portal-clinica .toolbar { display: grid; gap: 10px; margin-bottom: 12px; }
+.portal-clinica .filters { display: flex; flex-wrap: wrap; gap: 8px; }
+.portal-clinica .chip { border: 1px solid var(--line); background: var(--surface); border-radius: 8px; min-height: 32px; padding: 0 10px; cursor: pointer; font-size: 0.8125rem; }
+.portal-clinica .chip[aria-pressed="true"] { background: var(--accent); color: #fff; border-color: var(--accent); }
+.portal-clinica .search input, .portal-clinica .field input, .portal-clinica .field select, .portal-clinica .field textarea { width: 100%; border: 1px solid var(--line); background: var(--surface); border-radius: 8px; min-height: 34px; padding: 6px 10px; font-size: 0.8125rem; }
+.portal-clinica button.ui-select__option.on { background: var(--accent-soft); color: var(--accent); }
+.portal-clinica button.ui-date__day.on { background: var(--accent); color: #fff; }
+.portal-clinica .field.has-error .ui-date__control, .portal-clinica .field.has-error .ui-input { border-color: var(--danger); }
+.portal-clinica select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24'%3E%3Cpath fill='%23878a99' d='M7.41 8.58 12 13.17l4.59-4.59L18 10l-6 6-6-6z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  padding-right: 32px;
+}
+.portal-clinica .field textarea { min-height: 96px; resize: vertical; }
+.portal-clinica .fields { display: grid; gap: 12px; }
+.portal-clinica .field { display: flex; flex-direction: column; gap: 4px; font-weight: 500; font-size: 0.8125rem; }
+.portal-clinica .field.required > span::after,
+.portal-clinica .required-mark::after,
+.portal-clinica th.required::after { content: " *"; color: var(--danger); font-weight: 600; }
+.portal-clinica .field .hint { color: var(--muted); font-weight: 400; font-size: 12px; }
+.portal-clinica .field .error, .portal-clinica .error { color: var(--danger); font-weight: 500; font-size: 12px; }
+.portal-clinica .field.has-error input, .portal-clinica .field.has-error select, .portal-clinica .field.has-error textarea, .portal-clinica .field.has-error .ui-select__control { border-color: var(--danger); }
+.portal-clinica .split { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.portal-clinica .choices { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+.portal-clinica .choice { text-align: left; border: 1px solid var(--line); background: var(--surface); border-radius: 12px; padding: 12px; cursor: pointer; min-height: 78px; }
+.portal-clinica .choice.on { border-color: var(--accent); background: var(--accent-soft); }
+.portal-clinica .choice small, .portal-clinica .choice em { display: block; color: var(--muted); font-style: normal; font-weight: 400; margin-top: 4px; }
+.portal-clinica .choice:disabled { cursor: not-allowed; background: var(--bg); color: var(--muted); }
+.portal-clinica .steps { display: flex; gap: 14px; list-style: none; padding: 0; margin: 0 0 14px; border-bottom: 1px solid var(--line); }
+.portal-clinica .steps li { flex: 0 1 auto; }
+.portal-clinica .steps button { text-align: left; background: transparent; border: 0; border-bottom: 2px solid transparent; border-radius: 0; padding: 6px 0 8px; margin-bottom: -1px; cursor: pointer; font-size: 0.8125rem; }
+.portal-clinica .steps .idx { display: block; font-size: 11px; color: var(--muted); }
+.portal-clinica .steps li.on button { border-bottom-color: var(--accent); color: var(--ink); }
+.portal-clinica .actions:not(th):not(td) { display: flex; justify-content: space-between; gap: 10px; margin-top: 12px; }
+.portal-clinica .row { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; padding: 10px 0; border-top: 1px solid var(--line); text-decoration: none; }
+.portal-clinica .rows .row:first-child { border-top: 0; padding-top: 0; }
+.portal-clinica .row small { display: block; color: var(--muted); font-size: 12px; }
+.portal-clinica .row .amount { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; }
+.portal-clinica .amount { font-variant-numeric: tabular-nums; font-weight: 600; text-align: right; font-size: 0.875rem; }
+.portal-clinica .meta { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; }
+.portal-clinica .meta span { display: block; color: var(--muted); font-size: 12px; }
+.portal-clinica .meta strong { display: block; margin-top: 2px; font-size: 0.875rem; }
+.portal-clinica .timeline { list-style: none; margin: 0; padding: 0; }
+.portal-clinica .timeline li { position: relative; padding: 0 0 16px 22px; }
+.portal-clinica .timeline li::before { content: ""; position: absolute; left: 0; top: 5px; width: 10px; height: 10px; border-radius: 99px; background: var(--line); }
+.portal-clinica .timeline li[data-done="true"]::before { background: var(--accent); }
+.portal-clinica .timeline li::after { content: ""; position: absolute; left: 4px; top: 18px; bottom: 0; width: 2px; background: var(--line); }
+.portal-clinica .timeline li:last-child::after { display: none; }
+.portal-clinica .timeline p { margin: 2px 0; color: var(--muted); }
+.portal-clinica .data-table { width: 100%; border-collapse: collapse; }
+.portal-clinica .data-table th { text-align: left; font-size: 11px; color: var(--muted); font-weight: 500; padding: 0 8px 8px; }
+.portal-clinica .data-table td { padding: 9px 8px; border-top: 1px solid var(--line); vertical-align: middle; font-size: 0.8125rem; }
+.portal-clinica .data-table tbody tr:hover td { background: var(--hover); }
+.portal-clinica .data-table a { font-weight: 600; text-decoration: none; }
+.portal-clinica .empty { text-align: center; padding: 22px 12px; }
+.portal-clinica .empty h2 { margin: 0 0 6px; font-size: 1rem; }
+.portal-clinica .vh { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+.portal-clinica .file { display: flex; justify-content: space-between; gap: 12px; align-items: center; padding: 12px 0; border-top: 1px solid var(--line); }
+.portal-clinica .file input { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); }
+.portal-clinica .only-mobile { display: none; }
+.portal-clinica .how { margin: 8px 0 0; padding-left: 18px; }
+@media (max-width: 960px) {
+  .portal-clinica .aside { position: fixed; z-index: 30; transform: translateX(-105%); transition: transform 0.2s ease; }
+  .portal-clinica .aside.open { transform: none; }
+  .portal-clinica .menu-btn, .portal-clinica .brand-mobile { display: flex; }
+  .portal-clinica .content { padding: 18px 16px 112px; }
+  .portal-clinica .bottom { display: grid; grid-template-columns: repeat(4, 1fr); position: fixed; left: 0; right: 0; bottom: 0; z-index: 15; background: linear-gradient(180deg, #101a2b 0%, #0b1523 100%); border-top: 1px solid rgba(105, 129, 161, 0.24); padding: 4px 6px calc(6px + env(safe-area-inset-bottom)); }
+  .portal-clinica .bottom a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; color: #dce7f4; font-size: 11px; font-weight: 500; min-height: 56px; border-radius: 12px; }
+  .portal-clinica .bottom a .nav-ico { width: 28px; height: 28px; border-radius: 9px; background: rgba(74, 176, 193, 0.18); color: #7ed4e2; display: inline-flex; align-items: center; justify-content: center; }
+  .portal-clinica .bottom a[aria-current="page"] { color: #fff; background: rgba(74, 176, 193, 0.22); }
+  .portal-clinica .bottom a[aria-current="page"] .nav-ico { background: linear-gradient(135deg, #5ec4d4 0%, #3a96a6 100%); color: #fff; }
+  .portal-clinica .user-name, .portal-clinica .phase { display: none; }
+}
+@media (min-width: 961px) { .portal-clinica .scrim { display: none; } }
+@media (max-width: 800px) {
+  .portal-clinica .grid-2, .portal-clinica .stats, .portal-clinica .tiles, .portal-clinica .split { grid-template-columns: 1fr; }
+  .portal-clinica .stats .stat + .stat { border-left: 0; border-top: 1px solid var(--line); }
+  .portal-clinica .steps { display: grid; }
+  .portal-clinica .page-head { flex-direction: column; align-items: stretch; }
+  .portal-clinica .only-desktop { display: none; }
+  .portal-clinica .only-mobile { display: block; }
+}

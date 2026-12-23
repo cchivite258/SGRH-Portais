@@ -1,0 +1,210 @@
+[data-bs-theme="dark"] .portal-colaborador,
+[data-bs-theme="dark"] .portal-clinica {
+  --bg: #0f1114;
+  --surface: #1a1c1f;
+  --ink: #e9ebec;
+  --muted: #adb5bd;
+  --line: #2c2e30;
+  --hover: rgba(255, 255, 255, 0.06);
+  --track: #2c2e30;
+  --shadow: rgba(0, 0, 0, 0.35) 0px 2px 4px -1px;
+  --warn: #f6b749;
+  --danger: #ff8a8a;
+  --ok: #2dcb73;
+}
+
+[data-bs-theme="dark"] body,
+[data-bs-theme="dark"] .gate,
+[data-bs-theme="dark"] .auth {
+  background: #0f1114;
+  color: #e9ebec;
+}
+
+[data-bs-theme="dark"] .gate {
+  background:
+    radial-gradient(circle at top right, rgba(55, 98, 234, 0.16), transparent 42%),
+    radial-gradient(circle at bottom left, rgba(74, 176, 193, 0.12), transparent 38%),
+    #0f1114;
+}
+
+[data-bs-theme="dark"] .gate .gate-bar {
+  background: rgba(26, 28, 31, 0.88);
+  border-bottom-color: #2c2e30;
+}
+
+[data-bs-theme="dark"] .gate .card {
+  background: #1a1c1f;
+  border-color: #2c2e30;
+}
+
+[data-bs-theme="dark"] .pick,
+[data-bs-theme="dark"] .form {
+  background: #1a1c1f;
+}
+
+[data-bs-theme="dark"] .gate .banner {
+  background: #12141a;
+}
+
+[data-bs-theme="dark"] .auth aside {
+  background: #12141a;
+  color: #e9ebec;
+}
+
+[data-bs-theme="dark"] .auth aside p {
+  color: #adb5bd;
+}
+
+[data-bs-theme="dark"] .auth .mark {
+  background: #1a1c1f;
+}
+
+.portal-tools { display: flex; align-items: center; gap: 8px; }
+.portal-tools .lang,
+.portal-colaborador .lang,
+.portal-clinica .lang { position: relative; }
+
+.gate-bar .icon-btn,
+.auth-bar .icon-btn,
+.tools .icon-btn,
+.portal-tools .icon-btn {
+  min-width: 40px;
+  min-height: 40px;
+  border: 0;
+  background: transparent;
+  color: #212529;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font: inherit;
+}
+
+.gate-bar .icon-btn:hover,
+.auth-bar .icon-btn:hover,
+.tools .icon-btn:hover,
+.portal-tools .icon-btn:hover {
+  background: rgba(55, 98, 234, 0.08);
+}
+
+[data-bs-theme="dark"] .gate-bar .icon-btn,
+[data-bs-theme="dark"] .auth-bar .icon-btn,
+[data-bs-theme="dark"] .tools .icon-btn,
+[data-bs-theme="dark"] .portal-tools .icon-btn {
+  color: #e9ebec;
+}
+
+[data-bs-theme="dark"] .gate-bar .icon-btn:hover,
+[data-bs-theme="dark"] .auth-bar .icon-btn:hover,
+[data-bs-theme="dark"] .tools .icon-btn:hover,
+[data-bs-theme="dark"] .portal-tools .icon-btn:hover {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.gate-bar .lang-menu,
+.auth-bar .lang-menu,
+.tools .lang-menu,
+.portal-tools .lang-menu,
+.portal-colaborador .lang-menu,
+.portal-clinica .lang-menu {
+  position: absolute;
+  top: 48px;
+  right: 0;
+  z-index: 30;
+  min-width: 160px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  box-shadow: var(--shadow);
+  padding: 6px;
+}
+
+.gate-bar .lang-menu button,
+.auth-bar .lang-menu button,
+.tools .lang-menu button,
+.portal-tools .lang-menu button,
+.portal-colaborador .lang-menu button,
+.portal-clinica .lang-menu button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  text-align: left;
+  border: 0;
+  background: transparent;
+  border-radius: 4px;
+  min-height: 40px;
+  padding: 0 10px;
+  cursor: pointer;
+  color: inherit;
+  font: inherit;
+}
+
+.gate-bar .lang-menu button[aria-current="true"],
+.auth-bar .lang-menu button[aria-current="true"],
+.tools .lang-menu button[aria-current="true"],
+.portal-tools .lang-menu button[aria-current="true"],
+.portal-colaborador .lang-menu button[aria-current="true"],
+.portal-clinica .lang-menu button[aria-current="true"],
+.gate-bar .lang-menu button:hover,
+.auth-bar .lang-menu button:hover,
+.tools .lang-menu button:hover,
+.portal-tools .lang-menu button:hover,
+.portal-colaborador .lang-menu button:hover,
+.portal-clinica .lang-menu button:hover { background: var(--hover, #f3f6f9); }
+
+[data-bs-theme="dark"] .portal-colaborador .nav-link,
+[data-bs-theme="dark"] .portal-clinica .nav-link { color: #dce7f4; }
+
+@media (min-width: 961px) {
+  .portal-colaborador.is-collapsed .aside,
+  .portal-clinica.is-collapsed .aside {
+    width: 72px;
+    flex-basis: 72px;
+    padding-inline: 10px;
+  }
+
+  .portal-colaborador.is-collapsed .brand div,
+  .portal-clinica.is-collapsed .brand div,
+  .portal-colaborador.is-collapsed .menu-search,
+  .portal-clinica.is-collapsed .menu-search,
+  .portal-colaborador.is-collapsed .nav-link span:not(.nav-ico),
+  .portal-clinica.is-collapsed .nav-link span:not(.nav-ico),
+  .portal-colaborador.is-collapsed .nav-count,
+  .portal-clinica.is-collapsed .nav-count,
+  .portal-colaborador.is-collapsed .nav-empty,
+  .portal-clinica.is-collapsed .nav-empty,
+  .portal-colaborador.is-collapsed .aside-foot,
+  .portal-clinica.is-collapsed .aside-foot { display: none; }
+
+  .portal-colaborador.is-collapsed .nav-link,
+  .portal-clinica.is-collapsed .nav-link {
+    justify-content: center;
+    padding: 0;
+    min-height: 36px;
+    background: transparent;
+    border-color: transparent;
+    transform: none;
+  }
+
+  .portal-colaborador.is-collapsed .nav-link[aria-current="page"],
+  .portal-clinica.is-collapsed .nav-link[aria-current="page"] {
+    background: transparent;
+    border-color: transparent;
+    color: #fff;
+  }
+
+  .portal-colaborador.is-collapsed .nav-link[aria-current="page"] .nav-ico {
+    background: linear-gradient(135deg, #4f9cf7 0%, #3478b7 100%);
+    color: #fff;
+  }
+
+  .portal-clinica.is-collapsed .nav-link[aria-current="page"] .nav-ico {
+    background: linear-gradient(135deg, #5ec4d4 0%, #3a96a6 100%);
+    color: #fff;
+  }
+
+  .portal-colaborador.is-collapsed .brand,
+  .portal-clinica.is-collapsed .brand { justify-content: center; padding-inline: 0; }
+}
